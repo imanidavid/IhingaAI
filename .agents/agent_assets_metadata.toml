@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "4PbrZejVFRmCEgEmeJpGh"
+uri = "file://FIGMA_MAKE_PROMPT.md"
+type = "text"
+title = "IHINGA AI — Complete Figma Make Prompt"
